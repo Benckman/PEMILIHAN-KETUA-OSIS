@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Voting OSIS</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    function pilih(nama) {
+      alert("Kamu memilih: " + nama + " ✅\nTerima kasih telah berpartisipasi!");
+      window.location.href = "index.html";
+    }
+  </script>
+</head>
+<body>
+  <h2>Pilih Calon Ketua OSIS</h2>
+
+  <div class="grid">
+    <div class="card" onclick="pilih('Ambacong')">
+      <img src="https://iili.io/Km3nswl.png" alt="Ambacong">
+      <h3>Ambacong</h3>
+    </div>
+
+    <div class="card" onclick="pilih('Ambaruwo')">
+      <img src="https://iili.io/Km3adCb.jpg" alt="Ambaruwo">
+      <h3>Ambaruwo</h3>
+    </div>
+
+    <div class="card" onclick="pilih('Ambasafat')">
+      <img src="https://iili.io/Km3ET2j.md.webp" alt="Ambasafat">
+      <h3>Ambasafat</h3>
+    </div>
+  </div>
+</body>
+</html>
